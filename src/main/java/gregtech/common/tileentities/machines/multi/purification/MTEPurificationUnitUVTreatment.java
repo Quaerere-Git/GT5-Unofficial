@@ -407,9 +407,9 @@ public class MTEPurificationUnitUVTreatment extends MTEPurificationUnitBase<MTEP
 
     @Override
     public void saveNBTData(NBTTagCompound aNBT) {
-        super.saveNBTData(aNBT);
         aNBT.setInteger("numSwapsPerformed", numSwapsPerformed);
         aNBT.setInteger("timeUntilNextSwap", timeUntilNextSwap);
+        super.saveNBTData(aNBT);
     }
 
     @Override
